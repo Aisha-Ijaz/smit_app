@@ -1,0 +1,53 @@
+.login-page {
+  min-height: 100vh; display: flex; align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8f5ee 0%, #f4f7f5 60%, #e8f0ea 100%);
+  position: relative; overflow: hidden; padding: 24px;
+}
+.login-bg-circle { position: absolute; border-radius: 50%; pointer-events: none; }
+.lbc1 { width: 480px; height: 480px; top: -140px; right: -100px; background: rgba(26,122,76,0.07); }
+.lbc2 { width: 280px; height: 280px; bottom: -60px; left: -50px; background: rgba(26,122,76,0.06); }
+.lbc3 { width: 180px; height: 180px; top: 45%; left: 58%; background: rgba(240,165,0,0.07); }
+
+.login-card {
+  background: white; border-radius: 20px; padding: 44px 40px;
+  width: 420px; max-width: 100%;
+  box-shadow: 0 20px 60px rgba(26,122,76,0.14);
+  position: relative; z-index: 1; text-align: center;
+}
+.login-logo {
+  width: 68px; height: 68px; background: var(--primary-light);
+  border-radius: 18px; display: flex; align-items: center;
+  justify-content: center; font-size: 30px; color: var(--primary);
+  margin: 0 auto 18px;
+}
+.login-card h1 { font-family: var(--font-head); font-size: 26px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.login-subtitle { font-size: 13px; color: var(--text-muted); margin-bottom: 26px; }
+
+.error-banner {
+  background: #fdecea; border: 1px solid #f5c6c2; color: var(--danger);
+  border-radius: var(--radius-sm); padding: 11px 14px; font-size: 13px;
+  font-weight: 500; margin-bottom: 18px; text-align: left;
+  display: flex; align-items: center; gap: 8px;
+}
+
+.input-wrap { position: relative; }
+.input-icon-left {
+  position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+  color: var(--text-muted); font-size: 13px; pointer-events: none;
+}
+.form-control.padded-left { padding-left: 40px; }
+.form-control.padded-right { padding-right: 40px; }
+.eye-btn {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; cursor: pointer; color: var(--text-muted); font-size: 13px;
+}
+.form-group { margin-bottom: 14px; text-align: left; }
+.login-submit { width: 100%; justify-content: center; padding: 13px; font-size: 15px; margin-top: 8px; }
+.auth-switch { font-size: 13px; color: var(--text-muted); margin-top: 18px; }
+.auth-switch a { color: var(--primary); font-weight: 700; text-decoration: none; }
+.demo-hint {
+  margin-top: 16px; background: var(--surface2); border-radius: var(--radius-sm);
+  padding: 10px 14px; font-size: 12px; color: var(--text-muted);
+  display: flex; align-items: center; gap: 8px;
+}
